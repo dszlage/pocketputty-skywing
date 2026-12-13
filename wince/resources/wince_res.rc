@@ -1,0 +1,365 @@
+//Microsoft eMbedded Visual C++ generated resource script.
+//
+#include "wince_res.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "wince_newres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// English (U.S.) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+#ifdef _WIN32
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+#pragma code_page(1252)
+#endif //_WIN32
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_MAINBOX DIALOG DISCARDABLE  0, 0, 156, 116
+STYLE WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "PuTTY Configuration"
+FONT 8, "Tahoma"
+BEGIN
+    PUSHBUTTON      "About",IDC_ABOUT,4,104,40,10
+    DEFPUSHBUTTON   "Open",IDOK,68,104,40,10
+    PUSHBUTTON      "Cancel",IDCANCEL,111,104,40,10
+    CONTROL         "",IDC_STATIC,"SIPPREF",NOT WS_VISIBLE,-10,-10,6,6
+    CONTROL         "",IDC_CFGTAB,"SysTabControl32",0x0,0,0,156,102
+END
+
+IDD_CFG_SESSION DIALOG DISCARDABLE  0, 0, 154, 89
+STYLE DS_CONTROL | WS_CHILD
+FONT 8, "Tahoma"
+BEGIN
+    LTEXT           "Hostname (or IP address)",IDC_TEXT_HOST,2,8,115,8
+    LTEXT           "Port",IDC_TEXT_PORT,118,8,34,8
+    EDITTEXT        IDC_HOST,2,16,115,10,ES_AUTOHSCROLL
+    EDITTEXT        IDC_PORT,118,16,34,10,ES_RIGHT | ES_AUTOHSCROLL | 
+                    ES_NUMBER
+    COMBOBOX        IDC_PROTOCOL,2,27,70,54,CBS_DROPDOWNLIST | 
+                    CBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    GROUPBOX        "Specify your connection",IDC_STATIC,0,0,154,41
+    EDITTEXT        IDC_SESSION,2,49,123,10,ES_AUTOHSCROLL
+    LISTBOX         IDC_SESSLIST,2,59,123,28,LBS_NOINTEGRALHEIGHT | 
+                    LBS_DISABLENOSCROLL | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Load",IDC_SESSION_LOAD,126,49,26,10
+    PUSHBUTTON      "Save",IDC_SESSION_SAVE,126,60,26,10
+    PUSHBUTTON      "Delete",IDC_SESSION_DEL,126,71,26,10
+    GROUPBOX        "Stored session",IDC_STATIC,0,41,154,48
+END
+
+IDD_CFG_WINDOW DIALOG DISCARDABLE  0, 0, 154, 89
+STYLE DS_CONTROL | WS_CHILD
+FONT 8, "Tahoma"
+BEGIN
+    LTEXT           "Lines of scrollback",IDC_STATIC,2,9,125,8
+    EDITTEXT        IDC_SAVELINES,128,8,24,10,ES_AUTOHSCROLL | ES_NUMBER
+    CONTROL         "Display scrollbar in full screen mode",
+                    IDC_SCROLLBAR_IN_FULLSCREEN,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,2,21,127,10
+    GROUPBOX        "Control the scrollback",IDC_STATIC,0,0,154,32
+    LTEXT           "name,isbold,height,quality",IDC_FONTSPEC,2,41,119,16
+    PUSHBUTTON      "Change",IDC_CHOOSEFONT,122,40,30,10
+    GROUPBOX        "Font settings",IDC_STATIC,0,32,154,28
+    COMBOBOX        IDC_CODEPAGE,2,68,150,53,CBS_DROPDOWNLIST | 
+                    CBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    GROUPBOX        "Character set translation",IDC_STATIC,0,60,154,23
+END
+
+IDD_CFG_SSH DIALOG DISCARDABLE  0, 0, 154, 89
+STYLE DS_CONTROL | WS_CHILD
+FONT 8, "Tahoma"
+BEGIN
+    LTEXT           "Private key file for authentication",IDC_STATIC,2,8,113,
+                    8
+    EDITTEXT        IDC_KEYFILE,2,16,121,10,ES_AUTOHSCROLL
+    PUSHBUTTON      "Browse",IDC_CHOOSEKEYFILE,124,16,28,10
+    GROUPBOX        "Authentication parameters",IDC_STATIC,0,0,154,28
+    CONTROL         "Enable compression",IDC_COMPRESSION,"Button",
+                    BS_AUTOCHECKBOX | WS_TABSTOP,2,36,79,10
+    LTEXT           "Preferred SSH protocol version",IDC_STATIC,2,46,100,8
+    CONTROL         "1 only",IDC_PROT_SSH1ONLY,"Button",BS_AUTORADIOBUTTON,2,
+                    54,35,10
+    CONTROL         "1",IDC_PROT_SSH1,"Button",BS_AUTORADIOBUTTON,41,54,20,
+                    10
+    CONTROL         "2",IDC_PROT_SSH2,"Button",BS_AUTORADIOBUTTON,65,54,20,
+                    10
+    CONTROL         "2 only",IDC_PROT_SSH2ONLY,"Button",BS_AUTORADIOBUTTON,
+                    89,54,35,10
+    GROUPBOX        "Protocol options",IDC_STATIC,0,28,154,38
+END
+
+IDD_ABOUTBOX DIALOGEX 0, 0, 156, 116
+STYLE WS_POPUP | WS_BORDER
+EXSTYLE 0x80000000L
+FONT 8, "Tahoma"
+BEGIN
+    ICON            IDI_MAINICON,IDC_STATIC,0,0,20,20
+    CTEXT           "PocketPuTTY",IDC_STATIC,20,0,116,8,SS_NOPREFIX
+    CTEXT           "Development version",IDC_STATIC,20,8,116,8
+    CTEXT           "",IDC_BUILD,20,16,116,16,SS_CENTERIMAGE
+    CTEXT           "Copyright (C) 1997-2007\nSimon Tatham\nPocket PC port (C) 2003-2007\nAleš Berka (ales.berka@atlas.cz) and PocketPuTTY.NET developers",
+                    IDC_STATIC,20,32,116,40
+	CTEXT           "Battery capacity:",IDC_BATTLIFE,20,72,116,8
+    PUSHBUTTON      "PuTTY",IDA_WEB,19,102,55,10
+    PUSHBUTTON      "PocketPuTTY",IDC_POCKETPUTTY_WEB,82,102,55,10
+    GROUPBOX        "Visit homepage of:",IDC_STATIC,0,92,156,24
+    PUSHBUTTON      "View license",IDA_LICENCE,82,82,55,10
+END
+
+IDD_LICENCEBOX DIALOG DISCARDABLE  0, 0, 156, 116
+STYLE WS_POPUP | WS_BORDER
+EXSTYLE 0x80000000L
+FONT 8, "Tahoma"
+BEGIN
+    EDITTEXT        IDC_E_LICENCE,0,0,156,116,ES_MULTILINE | ES_READONLY | 
+                    WS_VSCROLL
+END
+
+IDD_CFG_CHOOSEFONT DIALOG DISCARDABLE  0, 0, 156, 116
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Font Settings"
+FONT 8, "Tahoma"
+BEGIN
+    LTEXT           "Terminal Font Name",IDC_STATIC,2,2,64,8
+    LTEXT           "Size",IDC_STATIC,118,2,14,8
+    COMBOBOX        IDC_FONTSPEC_NAME,2,12,114,53,CBS_DROPDOWNLIST | 
+                    CBS_SORT | CBS_NOINTEGRALHEIGHT | WS_VSCROLL | 
+                    WS_TABSTOP
+    EDITTEXT        IDC_FONTSPEC_HEIGHT,118,12,26,12,ES_RIGHT | 
+                    ES_AUTOHSCROLL | ES_NUMBER
+    CONTROL         "",IDC_FONTSPEC_HEIGHTSPIN,"msctls_updown32",
+                    UDS_SETBUDDYINT | UDS_ALIGNRIGHT | UDS_AUTOBUDDY | 
+                    UDS_ARROWKEYS,144,11,11,14
+    CONTROL         "Bold",IDC_FONTSPEC_ISBOLD,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,118,26,29,10
+    LTEXT           "Quality",IDC_STATIC,2,27,24,8
+    COMBOBOX        IDC_FONTSPEC_QUALITY,28,26,88,53,CBS_DROPDOWNLIST | 
+                    CBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    DEFPUSHBUTTON   "OK",IDOK,40,50,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,100,50,50,14
+END
+
+IDD_CFG_TUNNEL DIALOG DISCARDABLE  0, 0, 154, 89
+STYLE DS_CONTROL | WS_CHILD
+FONT 8, "Tahoma"
+BEGIN
+    LTEXT           "Add new forwarded port",IDC_STATIC,2,8,80,8
+    PUSHBUTTON      "Add",IDC_PFWD_ADD,89,8,31,10
+    PUSHBUTTON      "Remove",IDC_PFWD_REMOVE,121,8,31,10
+    LTEXT           "Source",IDC_STATIC,2,17,23,8
+    EDITTEXT        IDC_PFWD_SRC,39,16,24,10,ES_AUTOHSCROLL | ES_NUMBER
+    LTEXT           "Destination",IDC_STATIC,2,28,37,8
+    EDITTEXT        IDC_PFWD_DEST,39,27,113,10,ES_AUTOHSCROLL
+    CONTROL         "Local",IDC_PFWD_LOCAL,"Button",BS_AUTORADIOBUTTON,2,38,
+                    32,10
+    CONTROL         "Remote",IDC_PFWD_REMOTE,"Button",BS_AUTORADIOBUTTON,36,
+                    38,41,10
+    CONTROL         "Dynamic",IDC_PFWD_DYNAMIC,"Button",BS_AUTORADIOBUTTON,
+                    79,38,43,10
+    LTEXT           "Forwarded ports:",IDC_STATIC,2,48,57,8
+    LISTBOX         IDC_PFWD_LIST,2,57,150,30,LBS_NOINTEGRALHEIGHT | 
+                    LBS_DISABLENOSCROLL | WS_VSCROLL | WS_TABSTOP
+    GROUPBOX        "Port forward",IDC_STATIC,0,0,154,89
+END
+
+IDD_CFG_DATA DIALOG DISCARDABLE  0, 0, 154, 89
+STYLE DS_CONTROL | WS_CHILD
+FONT 8, "Tahoma"
+BEGIN
+    LTEXT           "Auto-login username",IDC_STATIC,2,9,67,8
+    EDITTEXT        IDC_USERNAME,70,8,80,10,ES_AUTOHSCROLL
+    GROUPBOX        "Login details",IDC_STATIC,0,0,154,20
+    LTEXT           "Terminal-type string",IDC_STATIC,2,29,65,8
+    EDITTEXT        IDC_TERMTYPE,70,28,80,10,ES_AUTOHSCROLL
+    LTEXT           "Terminal speeds",IDC_STATIC,2,40,52,8
+    EDITTEXT        IDC_TERMSPEED,70,39,80,10,ES_AUTOHSCROLL
+    GROUPBOX        "Terminal details",IDC_STATIC,0,20,154,32
+END
+
+IDD_CFG_CONNECTION DIALOG DISCARDABLE  0, 0, 154, 89
+STYLE DS_CONTROL | WS_CHILD
+FONT 8, "Tahoma"
+BEGIN
+    LTEXT           "Seconds between keepalives",IDC_STATIC,2,9,103,8
+    EDITTEXT        IDC_PING_INTERVAL,106,8,46,10,ES_AUTOHSCROLL | ES_NUMBER
+    GROUPBOX        "Sending of null packet",IDC_STATIC,0,0,154,20
+    CONTROL         "Dsiable Nagle's algorithm (TCP_NODELAY)",
+                    IDC_TCP_NODELAY,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,2,
+                    28,149,10
+    CONTROL         "Enable TCP keepalive (SO_KEEPALIVE)",IDC_TCP_KEEPALIVE,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,2,39,139,10
+    GROUPBOX        "Low-level TCP connection options",IDC_STATIC,0,20,154,
+                    31
+    CONTROL         "Auto",IDC_ADDRTYPE_UNSPEC,"Button",BS_AUTORADIOBUTTON,2,
+                    59,31,10
+    CONTROL         "IPv4",IDC_ADDRTYPE_IPV4,"Button",BS_AUTORADIOBUTTON,37,
+                    59,31,10
+    CONTROL         "IPv6",IDC_ADDRTYPE_IPV6,"Button",BS_AUTORADIOBUTTON,72,
+                    59,31,10
+    GROUPBOX        "Internet protocol version",IDC_STATIC,0,51,154,20
+END
+
+IDD_CFG_SERIAL DIALOG DISCARDABLE  0, 0, 154, 89
+STYLE DS_CONTROL | WS_CHILD
+FONT 8, "Tahoma"
+BEGIN
+    LTEXT           "Data bits",IDC_STATIC,2,9,30,8
+    EDITTEXT        IDC_SER_DATABITS,80,10,70,10,ES_RIGHT | ES_AUTOHSCROLL | 
+                    ES_NUMBER
+    LTEXT           "Stop bits",IDC_STATIC,2,21,29,8
+    EDITTEXT        IDC_SER_STOPBITS,80,22,70,10,ES_RIGHT | ES_AUTOHSCROLL | 
+                    ES_NUMBER
+    LTEXT           "Parity",IDC_STATIC,2,36,20,8
+    COMBOBOX        IDC_SER_PARITY,80,34,70,63,CBS_DROPDOWNLIST | WS_VSCROLL | 
+                    WS_TABSTOP
+    LTEXT           "Flow control",IDC_STATIC,2,52,40,8
+    COMBOBOX        IDC_SER_FLOW,80,50,70,53,CBS_DROPDOWNLIST | WS_VSCROLL | 
+                    WS_TABSTOP
+    GROUPBOX        "Configure the serial line",IDC_STATIC,0,0,154,66
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+// Icon with lowest ID value placed first to ensure application icon
+// remains consistent on all systems.
+IDI_MAINICON            ICON    DISCARDABLE     "PocketPuTTY_big.ICO"
+IDI_MAINICON_SMALL      ICON    DISCARDABLE     "PocketPuTTY_small.ico"
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "wince_res.h\0"
+END
+
+2 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "#include ""wince_newres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Data
+//
+
+IDM_MENU SHMENUBAR MOVEABLE PURE 
+BEGIN
+    IDM_MENU, 1,
+    I_IMAGENONE, IDM_MAIN_COMMAND1, TBSTATE_ENABLED, 
+    TBSTYLE_DROPDOWN | TBSTYLE_AUTOSIZE, IDS_TOOLS, 0, 0,
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Menubar
+//
+
+IDM_MENU MENU DISCARDABLE 
+BEGIN
+    POPUP "Tools"
+    BEGIN
+        MENUITEM "About...",                    IDM_ABOUT
+        MENUITEM SEPARATOR
+        MENUITEM "Copy All to Clipboard",       IDM_COPYALL
+        MENUITEM "Clear Scrollback",            IDM_CLRSB
+        MENUITEM "Reset Terminal",              IDM_RESET
+        MENUITEM SEPARATOR
+        MENUITEM "Close",                       IDM_CLOSE
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// CEUX
+//
+
+HI_RES_AWARE CEUX MOVEABLE PURE 
+BEGIN
+    0x0001
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO DISCARDABLE 
+BEGIN
+    IDD_CFG_SERIAL, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        TOPMARGIN, 7
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    IDC_PUTTY               "PuTTY"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    IDS_COMMAND1            "Done "
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    IDS_TOOLS               "Tools"
+END
+
+#endif    // English (U.S.) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+
